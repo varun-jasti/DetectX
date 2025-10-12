@@ -57,11 +57,11 @@ Visualization (Display on UI)
 ## 🖼️ Screenshots  
 
 ### 🔹Object Detection
-![Object Detection](Object Detection_1.png)
+![Object Detection](Object_Detection_1.png)
 
-![Object Detection](Object Detection_2.png)
+![Object Detection](Object_Detection_2.png)
 
-![Object Detection](Object Detection_3.png)
+![Object Detection](Object_Detection_3.png)
 
 ### 🔹 Classification Output
 ![Classification](Segmentation_1.png)
