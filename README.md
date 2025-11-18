@@ -1,6 +1,6 @@
 # DETECT X — Comprehensive Image Processing Platform  
 
-**Detect X** is a unified **AI-powered image and video processing platform** developed as part of my internship at **ValueText Pvt. Ltd.**  
+**Detect X** is a unified **AI-powered image and video processing platform** developed as part of my internship. 
 The system integrates **multiple YOLO-based deep learning models** (trained on **Google Colab** with **Roboflow datasets**) into a **Flask web application** to perform:  
 
 - 🕵️ **Object Detection**  
